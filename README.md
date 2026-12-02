@@ -5,7 +5,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Welcome%20to%20My%20GitHub&fontAlign=50&fontAlignY=40&fontSize=45&desc=AI%20Developer%20%7C%20Cybersecurity%20%7C%20Innovator&descAlign=50&descAlignY=60"/>
 </p>
 
-<h1 align="center">Hi 👋 I'm Abhiraj Chauhan</h1>
+<h1 align="center">Hi 👋 I'm Anirudh Chauhan</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=BTech+CSE+(AI+%26+ML)+Student;AI+%26+Machine+Learning+Enthusiast;Cybersecurity+%26+Digital+Forensics;Python+%7C+Linux+%7C+Software+Development;Building+Intelligent+Real-World+Projects"/>
@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech CSE (AI & ML) Student at **KR Mangalam University**
+- 🎓 B.Tech CSE (AI & ML) Student 
 - 🤖 Passionate about **Artificial Intelligence and Machine Learning**
 - 🔐 Exploring **Cybersecurity and Digital Forensics**
 - 🐧 Working with **Linux, Ubuntu and system-level technologies**
